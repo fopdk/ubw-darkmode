@@ -1,7 +1,8 @@
 // ==UserScript==
 // @name         UBW / Unit4 ERP Dark Mode
-// @namespace    https://knowit.dk/kx/ubw-darkmode
+// @namespace    https://github.com/fopdk
 // @version      1.0.2
+// @author       FREDERICK
 // @description  Dark mode for Unit4 Business World (UBW). Rewrites the page's own stylesheet colors at runtime, so ExtJS grids, timesheets, menus and dialogs all follow.
 // @match        https://ubw.unit4cloud.com/se_kno_prod_web/*
 // @icon         https://ubw.unit4cloud.com/se_kno_prod_web/System/Images/Renderer/U4Agr.ico
@@ -14,6 +15,8 @@
 // @grant        unsafeWindow
 // @connect      services-cdn.unit4rd.com
 // @connect      *
+// @downloadURL  https://github.com/fopdk/ubw-darkmode/raw/main/code.user.js
+// @updateURL    https://github.com/fopdk/ubw-darkmode/raw/main/code.user.js
 // ==/UserScript==
 
 (function () {
